@@ -1,0 +1,15 @@
+{
+  "name": "fc-stats",
+  "type": "module",
+  "version": "0.1.1",
+  "description": "Learn module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "module"
+  ],
+  "author": "Jose Sitanggang",
+  "license": "MIT"
+}
