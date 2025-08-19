@@ -30,14 +30,14 @@ export const PI = 3.14;
  * @extends Error
  */
 class ErrorInvalidArgument extends Error {
-    /**
-     * Creates an instance of ErrorInvalidArgument with a custom message.
-     * @param {string} message - The error message describing the invalid argument.
-     */
-    constructor(message) {
-        super(message);
-        this.name = 'ErrorInvalidArgument';
-    }
+  /**
+   * Creates an instance of ErrorInvalidArgument with a custom message.
+   * @param {string} message - The error message describing the invalid argument.
+   */
+  constructor(message) {
+    super(message);
+    this.name = "ErrorInvalidArgument";
+  }
 }
 
 /**
@@ -50,7 +50,7 @@ class ErrorInvalidArgument extends Error {
  * console.log(sum(numbers)); // Outputs: 31
  */
 export function sum(nums) {
-    return nums.reduce((acc, cur) => acc + cur, 0);
+  return nums.reduce((acc, cur) => acc + cur, 0);
 }
 
 /**
@@ -63,10 +63,10 @@ export function sum(nums) {
  * console.log(average(numbers)); // Outputs: 6.2
  */
 export function average(nums) {
-    if (nums.length === 0) {
-        throw new ErrorInvalidArgument('Array is empty; cannot compute average.');
-    }
-    return sum(nums) / nums.length;
+  if (nums.length === 0) {
+    throw new ErrorInvalidArgument("Array is empty; cannot compute average.");
+  }
+  return sum(nums) / nums.length;
 }
 
 /**
@@ -81,14 +81,14 @@ export function average(nums) {
  * console.log(median(numbers)); // Outputs: 4
  */
 export function median(nums) {
-    if (nums.length === 0) {
-        throw new ErrorInvalidArgument('Array is empty; cannot compute median.');
-    }
-    const sorted = [...nums].sort((a, b) => a - b);
-    const midIndex = Math.floor(sorted.length / 2);
-    return isEven(sorted.length) ?
-        (sorted[midIndex - 1] + sorted[midIndex]) / 2 :
-        sorted[midIndex];
+  if (nums.length === 0) {
+    throw new ErrorInvalidArgument("Array is empty; cannot compute median.");
+  }
+  const sorted = [...nums].sort((a, b) => a - b);
+  const midIndex = Math.floor(sorted.length / 2);
+  return isEven(sorted.length)
+    ? (sorted[midIndex - 1] + sorted[midIndex]) / 2
+    : sorted[midIndex];
 }
 
 /**
@@ -98,5 +98,5 @@ export function median(nums) {
  * @returns {boolean} `true` if the number is even, `false` otherwise.
  */
 function isEven(n) {
-    return n % 2 === 0;
+  return n % 2 === 0;
 }
